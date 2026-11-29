@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "id": 20317197,
+    "width": 1440
+  },
+  "farm": {
+    "id": 5392139,
+    "width": 900
+  },
+  "harvest": {
+    "id": 37408649,
+    "width": 900
+  },
+  "market": {
+    "id": 28672824,
+    "width": 900
+  },
+  "connection": {
+    "id": 40927946,
+    "width": 900
+  },
+  "tomatoes": {
+    "id": 31508564,
+    "width": 800
+  },
+  "capsicum": {
+    "id": 7511807,
+    "width": 800
+  },
+  "wheat": {
+    "id": 9854639,
+    "width": 800
+  }
+}

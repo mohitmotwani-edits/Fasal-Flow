@@ -1,0 +1,541 @@
+.buyer-produce {
+  display: grid;
+  gap: 27px;
+}
+.editorial-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.buyer-lot {
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+.buyer-lot-image {
+  display: block;
+  overflow: hidden;
+  background: #e2e5d4;
+}
+.buyer-lot-image img {
+  width: 100%;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+  transition: transform 0.25s;
+}
+.buyer-lot-image:hover img {
+  transform: scale(1.025);
+}
+.buyer-lot-body {
+  padding: 17px 0 10px;
+}
+.buyer-lot-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.buyer-lot-top small {
+  font: 0.63rem var(--mono);
+  color: var(--muted);
+}
+.office .buyer-lot h2 {
+  font-size: 1.75rem;
+  margin: 13px 0 6px;
+  overflow-wrap: anywhere;
+}
+.buyer-lot h2 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.buyer-lot-body > p {
+  font-size: 0.83rem;
+  overflow-wrap: anywhere;
+}
+.buyer-lot-body dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 20px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.buyer-lot-body dd {
+  font-size: 0.82rem;
+}
+.buyer-lot-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-top: 12px;
+}
+.buyer-lot-actions .underlink {
+  font-size: 0.8rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.buyer-save {
+  max-width: 100%;
+}
+.buyer-save > button[aria-pressed='true'] {
+  color: #486133;
+}
+.buyer-save .field-error {
+  max-width: 260px;
+  font-size: 0.75rem;
+}
+.buyer-filters {
+  padding: 24px;
+  background: #faf8f0;
+  border: 1px solid var(--line);
+}
+.buyer-filter-main {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 18px;
+}
+.buyer-filter-extra {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.buyer-filters .office-field {
+  margin-bottom: 18px;
+}
+.buyer-filters .office-field label {
+  font-size: 0.78rem;
+}
+.buyer-filters input,
+.buyer-filters select {
+  font-size: 0.88rem;
+  min-width: 0;
+}
+.buyer-filter-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.buyer-filter-footer .underlink {
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+.buyer-results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 23px 0;
+}
+.buyer-results-bar > p {
+  font: 0.8rem var(--mono);
+}
+.buyer-sort {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+  font-size: 0.82rem;
+}
+.office .buyer-sort select {
+  width: auto;
+  max-width: 100%;
+  font-size: 0.8rem;
+  min-height: 44px;
+  padding: 8px 10px;
+}
+.buyer-view-switch {
+  display: flex;
+  gap: 0;
+}
+.buyer-view-switch button {
+  padding: 10px 12px;
+  border: 1px solid #a5ad98;
+  min-height: 44px;
+  font-size: 0.75rem;
+}
+.buyer-view-switch button + button {
+  border-left: 0;
+}
+.buyer-view-switch button[aria-pressed='true'] {
+  background: var(--field);
+  color: var(--paper);
+}
+.procurement-list {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+.procurement-list .buyer-lot {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 25px;
+  padding: 20px 0;
+}
+.procurement-list .buyer-lot-image {
+  align-self: start;
+}
+.procurement-list .buyer-lot-image img {
+  aspect-ratio: 1;
+}
+.procurement-list .buyer-lot-body {
+  padding: 0;
+}
+.procurement-list .buyer-lot-body dl {
+  display: flex;
+  margin-top: 14px;
+  padding-top: 12px;
+  justify-content: space-between;
+}
+.procurement-list .buyer-lot h2 {
+  margin-top: 8px;
+}
+.buyer-footnote {
+  margin-top: 28px;
+}
+.buyer-back {
+  display: inline-block;
+  margin-top: 23px;
+}
+.buyer-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 36px;
+}
+.buyer-main-photo {
+  width: 100%;
+  aspect-ratio: 0.95;
+  object-fit: cover;
+  background: #dfe4ce;
+}
+.buyer-thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+.buyer-thumbnails button {
+  border: 2px solid transparent;
+  padding: 3px;
+}
+.buyer-thumbnails button[aria-pressed='true'] {
+  border-color: var(--field);
+}
+.buyer-thumbnails img {
+  width: 70px;
+  height: 62px;
+  object-fit: cover;
+}
+.buyer-detail-summary {
+  overflow-wrap: anywhere;
+}
+.buyer-detail-price {
+  font: 400 clamp(1.8rem, 2.8vw, 2.5rem)/1.3 var(--mono);
+  letter-spacing: -0.06em;
+  margin: 18px 0 8px;
+}
+.buyer-detail-summary > dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 25px 0;
+  padding-block: 20px;
+  border-block: 1px solid var(--line);
+}
+.office .buyer-detail-summary h2 {
+  font-size: 1.7rem;
+  margin-bottom: 12px;
+}
+.buyer-detail-summary > p:not(.buyer-detail-price) {
+  font-size: 0.91rem;
+}
+.buyer-detail-summary .office-caption {
+  margin-top: 8px;
+}
+.buyer-detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 24px 0 10px;
+}
+.buyer-enquiry-form .office-field {
+  margin-top: 18px;
+}
+.buyer-enquiry-form .wizard-actions {
+  gap: 12px;
+}
+.buyer-enquiry-form .btn {
+  padding-inline: 18px;
+  font-size: 0.82rem;
+}
+.buyer-requirements-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+.buyer-requirements-layout .form-grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 0 18px;
+}
+.buyer-requirements-layout .office-form {
+  padding: 25px;
+}
+.office .buyer-requirements-layout .office-form h2 {
+  font-size: 1.8rem;
+}
+.buyer-requirements-layout .office-form > .office-caption {
+  margin: 14px 0 24px;
+}
+.buyer-requirements-layout .office-section-title {
+  margin-top: 0;
+}
+.buyer-requirement {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.buyer-requirement h3 {
+  margin: 14px 0 8px;
+}
+.buyer-requirement p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.buyer-requirement dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 16px 0;
+}
+.buyer-requirement .underlink {
+  font-size: 0.8rem;
+  margin-top: 12px;
+}
+.buyer-desk-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 30px;
+}
+.buyer-activity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.buyer-activity:first-of-type {
+  margin-top: 20px;
+}
+.office .buyer-activity h3 {
+  font-size: 1.4rem;
+}
+.buyer-activity p {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.buyer-activity .office-status {
+  white-space: nowrap;
+}
+.buyer-desk-layout .office-tip {
+  align-self: start;
+}
+.office .buyer-stat-note {
+  font: 0.72rem var(--sans);
+  letter-spacing: 0;
+  color: var(--muted);
+}
+.office-stats .buyer-stat-note {
+  max-width: 150px;
+}
+.buyer-enquiry {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 25px;
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+}
+.office .buyer-enquiry h2 {
+  font-size: 1.8rem;
+  margin: 14px 0;
+}
+.buyer-message {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.95rem;
+}
+@media (max-width: 1250px) {
+  .editorial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .buyer-requirements-layout {
+    grid-template-columns: 1fr;
+  }
+  .buyer-requirements-layout .office-form {
+    margin-bottom: 0;
+  }
+  .buyer-requirements-layout .office-form > .office-caption {
+    max-width: 600px;
+  }
+  .buyer-filter-extra {
+    grid-template-columns: 1fr 1fr;
+  }
+  .buyer-detail-layout {
+    gap: 25px;
+  }
+  .buyer-desk-layout {
+    grid-template-columns: 1fr;
+  }
+  .buyer-desk-layout .office-tip {
+    margin-top: 0;
+  }
+  .buyer-results-bar {
+    gap: 15px;
+  }
+  .buyer-sort {
+    margin-left: 0;
+  }
+  .buyer-view-switch {
+    margin-left: auto;
+  }
+}
+@media (max-width: 860px) {
+  .buyer-detail-summary > dl {
+    gap: 15px;
+  }
+  .buyer-filter-main {
+    grid-template-columns: 1fr 1fr;
+  }
+  .buyer-filter-main > .office-field:first-child {
+    grid-column: 1/-1;
+  }
+  .buyer-enquiry {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .buyer-produce {
+    gap: 25px;
+  }
+  .editorial-grid {
+    grid-template-columns: 1fr;
+  }
+  .buyer-filters {
+    padding: 18px 16px;
+  }
+  .buyer-filter-main,
+  .buyer-filter-extra {
+    gap: 0 12px;
+  }
+  .buyer-filter-main {
+    grid-template-columns: 1fr;
+  }
+  .buyer-filter-main > .office-field:first-child {
+    grid-column: auto;
+  }
+  .buyer-filter-footer {
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .buyer-filter-footer .office-caption {
+    font-size: 0.72rem;
+  }
+  .buyer-filters input,
+  .buyer-filters select {
+    font-size: 1rem;
+  }
+  .buyer-filters .office-field label {
+    font-size: 0.75rem;
+  }
+  .buyer-results-bar {
+    gap: 16px 10px;
+  }
+  .buyer-results-bar > p {
+    margin-right: auto;
+  }
+  .buyer-sort {
+    max-width: 100%;
+    gap: 8px;
+  }
+  .buyer-sort label {
+    font-size: 0.74rem;
+  }
+  .office .buyer-sort select {
+    max-width: 165px;
+    font-size: 0.75rem;
+  }
+  .buyer-view-switch {
+    width: 100%;
+    margin: 0;
+  }
+  .buyer-view-switch button {
+    flex: 1;
+  }
+  .procurement-list .buyer-lot {
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .procurement-list .buyer-lot-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .office .procurement-list .buyer-lot h2 {
+    font-size: 1.5rem;
+  }
+  .procurement-list .buyer-lot-body dl {
+    gap: 12px;
+  }
+  .buyer-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .buyer-main-photo {
+    aspect-ratio: 1.15;
+  }
+  .buyer-detail-price {
+    font-size: 2.2rem;
+  }
+  .buyer-detail-summary > dl {
+    gap: 18px;
+  }
+  .buyer-requirements-layout .office-form {
+    padding: 22px 16px;
+  }
+  .buyer-requirements-layout .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .buyer-requirement dl {
+    gap: 17px;
+  }
+  .buyer-activity {
+    gap: 15px;
+  }
+  .buyer-enquiry .buyer-lot-actions {
+    justify-content: flex-start;
+  }
+  .buyer-lot-actions {
+    gap: 15px;
+  }
+  .buyer-detail-actions .btn {
+    flex: 1;
+    min-width: 150px;
+  }
+  .buyer-detail-actions {
+    gap: 16px;
+  }
+  .buyer-detail-summary .office-caption {
+    font-size: 0.8rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .buyer-lot-image img {
+    transition: none;
+  }
+  .buyer-lot-image:hover img {
+    transform: none;
+  }
+}

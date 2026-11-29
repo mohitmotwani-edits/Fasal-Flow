@@ -1,0 +1,243 @@
+.connection-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 24px 0;
+}
+.connection-filter label {
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.office .connection-filter select {
+  width: auto;
+  max-width: 100%;
+  min-width: 180px;
+  font-size: 0.85rem;
+}
+.connection-inline-link {
+  margin-bottom: 22px;
+}
+.connection-match,
+.connection-enquiry {
+  border-block-end: 1px solid var(--line);
+  padding: 30px 0;
+}
+.match-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+}
+.match-heading h2 {
+  margin: 12px 0;
+}
+.match-heading > div {
+  min-width: 0;
+}
+.match-heading p {
+  overflow-wrap: anywhere;
+}
+.match-heading .office-status {
+  white-space: nowrap;
+}
+.match-heading small {
+  overflow-wrap: anywhere;
+}
+.match-score {
+  text-align: right;
+  flex-shrink: 0;
+}
+.match-score strong {
+  display: block;
+  font: 400 2.6rem/1.1 var(--mono);
+  letter-spacing: -0.05em;
+}
+.match-score strong small {
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+.match-score > span {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.connection-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px 32px;
+  border-block: 1px solid var(--line);
+  padding: 20px 0;
+  margin: 22px 0;
+}
+.connection-facts > div {
+  min-width: 110px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.match-breakdown {
+  background: #e8ebdb;
+  padding: 22px;
+}
+.match-breakdown dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.match-breakdown dd {
+  font-size: 1.2rem;
+}
+.match-breakdown ul {
+  padding: 15px 0 0 18px;
+  margin: 0;
+}
+.match-breakdown li {
+  font-size: 0.87rem;
+  margin-bottom: 10px;
+  line-height: 1.65;
+}
+.factor-state {
+  font: 0.66rem var(--mono);
+  text-transform: uppercase;
+  color: #3a522a;
+}
+.factor-state.missing,
+.factor-state.incompatible,
+.factor-state.insufficient {
+  color: #8b3a22;
+  font-weight: 700;
+}
+.connection-enquiry-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.connection-enquiry-actions .btn {
+  font-size: 0.83rem;
+  padding: 0 18px;
+  min-height: 44px;
+}
+.connection-warning {
+  border-left: 3px solid var(--gold);
+  padding: 12px 16px;
+  background: #eae2cd;
+  margin-top: 20px;
+  font-size: 0.88rem;
+}
+.enquiry-history {
+  margin-top: 20px;
+  font-size: 0.83rem;
+}
+.enquiry-history summary {
+  min-height: 44px;
+  display: list-item;
+  cursor: pointer;
+  padding-top: 12px;
+}
+.enquiry-history summary:focus-visible {
+  outline: 3px solid #ad531f;
+  outline-offset: 3px;
+}
+.enquiry-history ol {
+  padding-left: 20px;
+  line-height: 1.9;
+}
+.enquiry-accepted {
+  background: var(--lime);
+  color: var(--field);
+}
+.enquiry-declined,
+.enquiry-closed {
+  background: #dedbd0;
+  color: #5e5547;
+}
+.connection-enquiry-form .office-field {
+  margin-bottom: 19px;
+}
+.connection-enquiry-form input,
+.connection-enquiry-form textarea {
+  min-width: 0;
+}
+.connection-enquiry-form label {
+  font-size: 0.82rem;
+}
+.connection-enquiry-form input[readonly] {
+  background: #e9e9dc;
+  color: #56604e;
+  font-size: 0.83rem;
+}
+.connection-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+.connection-form-actions .btn {
+  font-size: 0.8rem;
+  padding-inline: 15px;
+}
+.connection-form-actions .underlink {
+  font-size: 0.8rem;
+}
+@media (max-width: 800px) {
+  .match-breakdown dl {
+    grid-template-columns: 1fr 1fr;
+  }
+  .connection-facts {
+    gap: 20px;
+  }
+  .match-heading {
+    gap: 15px;
+  }
+}
+@media (max-width: 550px) {
+  .match-heading {
+    flex-wrap: wrap;
+  }
+  .match-score {
+    text-align: left;
+  }
+  .match-score strong {
+    font-size: 2rem;
+  }
+  .match-breakdown {
+    padding: 18px 15px;
+  }
+  .match-breakdown li {
+    font-size: 0.8rem;
+  }
+  .match-breakdown dt {
+    font-size: 0.7rem;
+  }
+  .match-breakdown dl {
+    gap: 16px 10px;
+  }
+  .connection-match,
+  .connection-enquiry {
+    padding-block: 25px;
+  }
+  .connection-form-actions .btn {
+    flex: 1;
+  }
+  .connection-form-actions > .underlink {
+    width: 100%;
+    text-align: left;
+  }
+  .connection-facts dd {
+    font-size: 0.8rem;
+  }
+  .office .connection-filter select {
+    width: 100%;
+  }
+  .connection-filter {
+    gap: 10px;
+  }
+  .connection-enquiry .match-heading > .office-status {
+    margin-bottom: 0;
+  }
+}
